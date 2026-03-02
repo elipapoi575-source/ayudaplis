@@ -1,0 +1,4 @@
+//accesories
+ActivateChildAll:YandereChan:Katy's Waist Cardigan:True
+ActivateChildAll:YandereChan:Cat Ears:True
+ActivateChildAll:YandereChan:Council Armband (Megami):True
